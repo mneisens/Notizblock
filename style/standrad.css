@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+    margin-top: 0;
+    scroll-behavior: smooth;
+}
+
+a{
+    text-decoration: none;
+}
+
+:root {
+    --bg-main: #0f1115;
+    --bg-panel: #161a22;
+    --bg-card: #1e2330;
+    --text-main: #e6e8ee;
+    --text-muted: #9aa0b3;
+    --accent: #6cb6ff;
+    --border: #2a3040;
+    }

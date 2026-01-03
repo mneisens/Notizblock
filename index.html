@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notizblock</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./style/standrad.css" />
+  </head>
+
+  <body onload="renderNotes()">
+    <nav>
+      <h1>Notizblock</h1>
+      <div>
+        <button id="btn-deletet-Notes" onclick="showDeletedNotes()">gelöschte Notizen</button>
+        <button id="btn-notes" class="d-none" onclick="showNotes()">aktuelle Notizen</button>
+        <button id="add-new-note">neue Notiz</button>
+      </div>
+    </nav>
+
+    <div id="error" class="error d-none"></div>
+    <main>
+      <div id="main-container" class="collection">
+        <div id="content"></div>
+      </div>
+      <div id="deleted-Notes" class="collection d-none">
+        <h1>gelöschte Notizen</h1>
+        <div id="trashNotes"></div>
+      </div>
+    </main>
+
+    <div class="modal-overlay d-none" id="modal-overlay"></div>
+    <div class="new-note d-none" id="new-note">
+      <h1>Neue Notiz</h1>
+      <form id="note-form" onsubmit="handleNoteSubmit(event)">
+        <div class="new-note-main-content">
+          <input id="title-input" type="text" name="title" placeholder="Titel" required />
+          <textarea id="note_input" name="note" placeholder="Notiz hier eingeben" required></textarea>
+        </div>
+        <div class="note-actions">
+          <button type="submit">Notiz speichern</button>
+          <button type="button" id="removeNewNote">Abbrechen</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
